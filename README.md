@@ -53,5 +53,5 @@ Operations  │ Process Modeling • Data Analysis • Systems Design
 ### Connect
 
 - **Portfolio:** [shanops.dev](https://shanops.dev)
-- **Engineering Log:** [https://github.com](https://github.com)
-- **LinkedIn:** [Add your LinkedIn URL here]
+- **Engineering Log:** 
+- **LinkedIn:** 
